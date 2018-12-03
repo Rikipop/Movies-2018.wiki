@@ -1,0 +1,2 @@
+My project is called Movies 2018, its simply about movies release in 2018. On the movie list page, you can add the info about the movie and a pic and rate it and like it and the you can edit and delete and the review page is just the name of the movie and a review.
+I tried to copy some urls but they just 
